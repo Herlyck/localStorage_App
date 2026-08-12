@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Notas - LocalStorage</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Gestor de Notas</h1>
+
+    <form id="formulario">
+      <input type="hidden" id="nota-id">
+      
+      <div class="campo">
+        <label for="titulo">Título</label>
+        <input type="text" id="titulo" placeholder="Ej: Comprar insumos" required>
+      </div>
+
+      <div class="campo">
+        <label for="contenido">Contenido</label>
+        <textarea id="contenido" placeholder="Escribe el detalle aquí..." required></textarea>
+      </div>
+
+      <button type="submit" id="btn-guardar">Guardar Nota</button>
+      <button type="button" id="btn-cancelar" class="btn-secundario oculto">Cancelar Edición</button>
+    </form>
+
+    <h2>Mis Notas</h2>
+    <div id="lista-notas" class="lista-notas">
+      <!-- Las notas se cargan dinámicamente -->
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
